@@ -16,8 +16,8 @@ import { Icons } from '@/components/icons';
 
 const navItems: NavItem[] = [
   { href: '/admin/dashboard', label: 'Dashboard', icon: LayoutDashboard },
-  { href: '#', label: 'Employees', icon: Users },
-  { href: '#', label: 'Settings', icon: Settings },
+  { href: '/admin/employees', label: 'Employees', icon: Users },
+  { href: '/admin/settings', label: 'Settings', icon: Settings },
 ];
 
 export default function AdminLayout({
