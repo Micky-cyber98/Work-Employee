@@ -1,3 +1,5 @@
+'use client';
+
 import { UserNav } from '@/components/layout/user-nav';
 import { SidebarNav, type NavItem } from '@/components/layout/sidebar-nav';
 import {
