@@ -52,12 +52,12 @@ export function ProfileSummaryCard({ employee }: ProfileSummaryCardProps) {
         </div>
       </CardContent>
       <CardFooter>
-        <Link href="/employee/profile" className="w-full">
-          <Button variant="outline" className="w-full">
+        <Button asChild variant="outline" className="w-full">
+          <Link href="/employee/profile">
             <FilePenLine className="mr-2 h-4 w-4" />
             Edit Profile
-          </Button>
-        </Link>
+          </Link>
+        </Button>
       </CardFooter>
     </Card>
   );

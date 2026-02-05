@@ -38,9 +38,9 @@ export function LoginForm() {
             </div>
           </CardContent>
           <CardFooter className="flex flex-col gap-4">
-            <Link href="/employee/dashboard" className="w-full">
-              <Button className="w-full">Login</Button>
-            </Link>
+            <Button asChild className="w-full">
+              <Link href="/employee/dashboard">Login</Link>
+            </Button>
             <p className="text-sm text-muted-foreground">
               Don't have an account?{' '}
               <a href="#" className="text-primary hover:underline">
@@ -67,9 +67,9 @@ export function LoginForm() {
             </div>
           </CardContent>
           <CardFooter className="flex flex-col gap-4">
-            <Link href="/admin/dashboard" className="w-full">
-              <Button className="w-full">Login</Button>
-            </Link>
+            <Button asChild className="w-full">
+              <Link href="/admin/dashboard">Login</Link>
+            </Button>
              <p className="text-sm text-muted-foreground">
               Don't have an account?{' '}
               <a href="#" className="text-primary hover:underline">
